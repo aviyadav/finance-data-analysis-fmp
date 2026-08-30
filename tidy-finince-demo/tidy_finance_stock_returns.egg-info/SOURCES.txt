@@ -1,0 +1,7 @@
+TF-README.md
+pyproject.toml
+tidy_finance_stock_returns.egg-info/PKG-INFO
+tidy_finance_stock_returns.egg-info/SOURCES.txt
+tidy_finance_stock_returns.egg-info/dependency_links.txt
+tidy_finance_stock_returns.egg-info/requires.txt
+tidy_finance_stock_returns.egg-info/top_level.txt

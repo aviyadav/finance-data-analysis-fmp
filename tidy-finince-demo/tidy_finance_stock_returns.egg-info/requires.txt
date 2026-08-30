@@ -1,0 +1,9 @@
+polars>=0.20.0
+numpy>=1.24.0
+tidyfinance>=0.1.0
+plotnine>=0.12.0
+mizani>=0.9.0
+matplotlib>=3.7.0
+
+[dev]
+pytest>=7.0.0

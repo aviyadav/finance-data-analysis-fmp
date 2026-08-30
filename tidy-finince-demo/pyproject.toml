@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tidy-finance-stock-returns"
+version = "0.1.0"
+description = "Python implementation and exercises for the Working with Stock Returns chapter from Tidy Finance"
+readme = "TF-README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "polars>=0.20.0",
+    "numpy>=1.24.0",
+    "tidyfinance>=0.1.0",
+    "plotnine>=0.12.0",
+    "mizani>=0.9.0",
+    "matplotlib>=3.7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["."]
+python_files = ["test_*.py"]
